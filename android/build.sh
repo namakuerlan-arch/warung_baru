@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Builds kasirpro.apk from the web app in the repo root.
+# Builds public/download/kasirpro.apk from the web app in public/.
 # Requires: JDK 17+, Android SDK with platforms;android-34 and build-tools;36.0.0
 # Usage: ANDROID_HOME=/path/to/sdk ./android/build.sh
 set -euo pipefail
-HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$(dirname "$HERE")"
+HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$(dirname "$HERE")/public"
 SDK="${ANDROID_HOME:?set ANDROID_HOME}"; BT="$SDK/build-tools/${BUILD_TOOLS:-36.0.0}"; JAR="$SDK/platforms/android-34/android.jar"
 OUT="$(mktemp -d)"; KS="${KEYSTORE:-$HERE/release.keystore}"
 mkdir -p "$OUT"/{assets/www,res/mipmap,gen,classes,dex}
