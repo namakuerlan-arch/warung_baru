@@ -33,8 +33,8 @@ import java.io.OutputStream;
 public class MainActivity extends Activity {
     private static final int REQ_FILE = 1;
     // Live site: same login and data as the web version, always up to date.
-    private static final String APP_URL = "https://cashierwarung.vercel.app/";
-    private static final String APP_HOST = "cashierwarung.vercel.app";
+    private static final String APP_URL = "https://warungbaru1.vercel.app/";
+    private static final String APP_HOST = "warungbaru1.vercel.app";
     private static final String OFFLINE_URL = "file:///android_asset/www/index.html";
     private WebView web;
     private ValueCallback<Uri[]> fileCb;
